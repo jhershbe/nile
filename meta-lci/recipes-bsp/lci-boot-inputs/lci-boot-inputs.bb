@@ -1,5 +1,5 @@
 SUMMARY = "VB-8034 boot build-time hardware inputs from the ni-lci feed"
-DESCRIPTION = "FSBL ELF and FPGA bitstreams for the VB-8034 boot chain."
+DESCRIPTION = "FSBL ELF and FIT FPGA bitstream for the VB-8034 boot chain."
 LICENSE = "CLOSED"
 
 COMPATIBLE_MACHINE = "vb8034"

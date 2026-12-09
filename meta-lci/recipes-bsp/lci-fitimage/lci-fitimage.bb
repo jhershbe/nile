@@ -21,8 +21,7 @@ EXCLUDE_FROM_WORLD = "1"
 # Version string embedded in the FIT metadata (cosmetic).
 LCI_FW_VERSION ?= "${BUILDNAME}"
 
-# FPGA bitstream embedded in the FIT (VB2Master synth bit.bin, distinct from the
-# FSBL bootgen bitstream).
+# FPGA bitstream embedded in the FIT (VB2Master synth bit.bin).
 LCI_FPGA_BITBIN ?= "${STAGING_DATADIR}/lci-boot-inputs/vb8034_master_synth.bit.bin"
 
 # LCI NAND UBI geometry (min I/O 2KB, LEB 126KB = 128K PEB - 2K, <=250 LEBs).
